@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image&media</title>
+</head>
+<body>
+    <header>
+        <h1>
+           IMAGE & MEDIA
+        </h1><P>
+            This is  illustrating how image and media are reperensented in html.
+        </P>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Image</h2>
+            <p>this is illustrating how images are represented in html.</p>
+            <p>images are represented using the &lt;img&gt; tag or &lt;picture&gt; tag or &lt;source&gt; tag by linking to an image file.</p>
+            <ul>
+                <li>&lt;img&gt; tag
+                    <br>
+                    <figure>
+                        <img src="image/pexels-markus-winkler-1430818-19856577.jpg" alt="Description of the image" width="200" height="100">
+                        <figcaption>Image of scrabble game</figcaption>
+                    </figure>
+                </li>
+                <li>&lt;picture&gt; tag
+                    <br>
+                    <figure>
+                        <picture>
+                            <source media="(min-width: 600px)" srcset="image/pexels-markus-winkler-1430818-19856577.jpg">
+                            <img src="image/pexels-markus-winkler-1430818-19856577.jpg" alt="Description of the image" width="200" height="100">
+                        </picture>
+                        <figcaption>Image of scrabble game</figcaption>
+                    </figure>
+                </li>
+                <li>&lt;source&gt; tag
+                    <br>
+                    <figure>
+                        <source srcset="https://images.pexels.com/photos/39093467/pexels-photo-39093467.jpeg" type="image/jpeg">
+                        <img src="https://images.pexels.com/photos/39093467/pexels-photo-39093467.jpeg" alt="Description of the image" width="200" height="300">
+                        <figcaption>Image of a woman holding a tea cup</figcaption>
+                    </figure>
+                </li>
+            </ul>
+        </section>
+        <section>
+            <h2>Media</h2>
+            <p>this is illustrating how media are represented in html.</p>
+            <p>media are represented using the &lt;video&gt; tag or &lt;audio&gt; tag by linking to a media file.</p>
+            <ul>
+                <li>&lt;video&gt; tag
+                    <br>
+                    <video width="400" height="240" controls autoplay muted loop>
+                        <source src="media/e6d8da2a-cf0c-439c-bbd9-c8657eb46ff5.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </li>
+                <li>&lt;audio&gt; tag
+                    <br>
+                    <audio controls autoplay muted loop>
+                        <source src="media/kaden_cook-8-bit-dungeon-251388.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </li>
+            </ul>   
+        </section>
+        <section>
+            <h2>Third party media</h2>
+            <p>This section illustrates ways to represent media from third-party sources like YouTube in HTML.</p>
+            <ul>
+                <li>&lt;iframe&gt; tag
+                    <br>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/T9g7eK1CFvc?si=vslBP6BC3KWWBf_M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+            </ul>
+        </section>
+        <footer>
+            <h2>Summary</h2>
+            <p>This page demonstrates various ways to represent media in HTML, including images, videos, and audio elements.</p>
+        </footer>
+    </main>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student form</title>
+</head>
+
+<body>
+    <section>
+        <h1>Student Form</h1>
+        <p>This is illustrating how forms are represented in html.</p>
+        <p>Forms are represented using the &lt;form&gt; tag by linking to a form file.</p>
+        <form method="post" action="#">
+            <fieldset>
+                <legend>Student Information</legend>
+                <div id="name-section">
+                    <label for="name">Name:</label>
+                    <input id="name" type="text" name="name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email address</label>
+                    <input id="email" type="email" name="email" required>
+                </div>
+                <br>
+                <div>
+                    <label for="dob">Date of Birth</label>
+                    <input id="dob" type="date" name="dob" required>
+                </div>
+                <div>
+                    <p>Choose your gender</p>
+                    <label for="gender">Male</label>
+                    <input id="gender" type="radio" name="gender" required>
+                    <label for="gender">Female</label>
+                    <input id="gender" type="radio" name="gender" required>
+                </div>
+                </div>
+            </fieldset>
+            <hr>
+            <fieldset>
+                <legend>Create your password</legend>
+                <div>
+                    <label for="password">Password</label>
+                    <input id="password" type="password" required>
+                    <br><br>
+                    <label for="">Confirm Password</label>
+                    <input id="confirmPassword" type="password" required>
+                </div>
+            </fieldset>
+            <hr>
+            <fieldset>
+                <legend>Course & Interest</legend>
+                <div>
+                    <label for="course">course</label>
+                    <select>
+                        <option>Html</options>
+                        <option>Css</options>
+                        <option>Javascript</options>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <legend>Interest:</legend>
+                    <label for="coding">Coding</label>
+                    <input id="coding" type="checkbox">
+                    <label for="design">Design</label>
+                    <input id="design" type="checkbox">
+                    <label for="design">Reading</label>
+                    <input id="reading" type="checkbox">
+                </div>
+                <br>
+                <div>
+                    <legend>Message:</legend>
+                    <textarea name="message" id="message" cols="30" rows="10"></textarea>
+                </div>
+            </fieldset>
+            <div>
+                <hr>
+                <fieldset>
+                    <div>
+                    <legend>Terms & Conditions</legend>
+                    <label for="terms">I agree to the terms and conditions</label>
+                    <input id="terms" type="checkbox" required>
+                    </div>
+                    <br>
+                    <button id="submit" type="submit">Submit</button>
+                    &nbsp;
+                    <button id="reset" type="reset">Reset</button>
+                </fieldset>
+
+            </div>
+        </form>
+    </section>
+</body>
+
+</html>
