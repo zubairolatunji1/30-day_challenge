@@ -1,0 +1,155 @@
+body{
+    background-color: #f2f2f2;
+}
+header{
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+header h1{
+    font-size: 36px;
+    margin: 0;
+    text-align: center;
+    color: #fff;
+}
+nav{
+    background-color: #444;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+}
+hr{
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+#about-me{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    width: 600px;
+    align-items: left;
+}
+#about-me h2{
+    font-size: 28px;
+    margin: 0;
+    text-align: center;
+    font: italic bold 24px/30px Georgia, serif;
+}
+h2{
+    font-style: oblique;
+    text-decoration: underline;
+    text-align: center;
+}
+#about-me img{
+    display: block;
+    margin: 20px 20px;
+}
+aside{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    width: 600px;
+    text-align: left;
+    text-decoration: none;
+    font-style: italic;
+}
+#experience-skills{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+ul.skills-list{
+    list-style-type: none;
+    margin: 10px 0;
+    padding: 0;
+    border: 2px solid #ccc;
+}
+.skill-item{
+    display: inline-block;
+    margin: 10px 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+.skill-item ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.skill-item ul li{
+    margin: 5px 0;
+}
+.skill-item:hover{
+    background-color: #ceced8;
+}
+figure{
+    text-align: center;
+}
+figure figcaption{
+    font-size: 18px;
+    font-style: italic; 
+    margin-top: 10px;
+    text-align: center;
+}
+img{
+    height: 200px;
+    width: 350px;
+    display: block;
+    margin: 10px auto;
+}
+.work-experience{
+    background-color: #8f8d8d;
+    padding: 20px;
+    margin: 20px auto;
+    width: 100%;
+    border: 2px solid #3e0d0d;}
+ol{
+    list-style-type: decimal;
+    margin: 10px 0;
+    padding: 0;
+}
+ol h3{
+    font-size: 20px;
+    margin: 10px 0;
+}
+ol li{
+    margin: 5px 0;
+    color: #fff;
+}
+.work-experience h2{
+    font-size: 28px;
+    margin: 0;
+    text-align: center;
+    font: italic bold 24px/30px Georgia, serif;
+}
+.work-experience ul li {
+    margin: 10px 0;
+    padding: 0;
+    color: #fff;
+
+}
+footer{
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
